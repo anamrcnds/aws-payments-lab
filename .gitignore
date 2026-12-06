@@ -1,0 +1,68 @@
+# Dependências
+node_modules/
+.pnpm-store/
+
+# Build / bundles (tsc, esbuild)
+dist/
+build/
+out/
+*.tsbuildinfo
+*.zip
+
+# Testes e cobertura (vitest, stryker)
+coverage/
+reports/
+.stryker-tmp/
+junit.xml
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# AWS (SAM, CDK, Serverless, credenciais locais)
+.aws-sam/
+cdk.out/
+.serverless/
+.aws/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+crash.log
+
+# Caches
+.cache/
+.eslintcache
+.vite/
+.vitest/
+.tmp/
+tmp/
+
+# Editores / IDEs
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.swp
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude Code (configurações locais)
+.claude/settings.local.json
